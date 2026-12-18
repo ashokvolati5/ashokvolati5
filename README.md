@@ -19,6 +19,7 @@ I spent seven years at Fox leading product for that kind of software. It covered
 
 ### Projects
 - [The Couch Was Right](https://github.com/ashokvolati5/the-couch-was-right) grades NFL coaches' fourth-down calls with real data and updates every week.
+- [Shipped](https://ashokvolati.com/pm-game-3d) is a five-minute 3D game where you run product at an AI company for one day, with three AI product calls to make, seven teams and one clock.
 - CrewFlow AI handles logistics for field crews and live events.
 
 ### Find me
