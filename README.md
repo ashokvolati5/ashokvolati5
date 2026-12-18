@@ -1,8 +1,8 @@
 ## Hi, I'm Ashok 👋
 
-I build AI tools for operations teams, the people who schedule, staff and track the cost of work that has to happen on time.
+I'm a product leader who builds AI tools for operations teams. At Fox I ran product for a platform that 10,000 people used to schedule and staff more than 3 million shifts.
 
-I spent seven years at Fox leading product for that kind of software. It covered scheduling, travel, cost tracking and field intelligence, and about 10,000 people used it on web, iOS and Android. Over five years it handled more than 3 million shifts. These days I build AI apps in the open and write about what I learn along the way.
+I spent seven years there working on scheduling, travel, cost tracking and field intelligence, across web, iOS and Android. These days I build AI apps in the open and write about what I learn along the way.
 
 ### What I'm working on
 - Recommendation engines that suggest who should take a job, who can share a car, and what can be reused
